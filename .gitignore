@@ -1,0 +1,28 @@
+# build output
+dist/
+
+# generated types
+.astro/
+
+# dependencies (kept in Box, not in git)
+node_modules/
+
+# dot file backup for Box (rebuilt after every commit and install)
+/dotfiles-backup.tar
+/dotfiles-backup.tar.part
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.production
+
+# macOS
+.DS_Store
+
+# editor
+.idea/
