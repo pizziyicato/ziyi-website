@@ -1,0 +1,257 @@
+{
+ "allowUncovered": true,
+ "regions": [
+  {
+   "id": "dateline",
+   "kind": "text",
+   "grid": "A0:G0",
+   "box": {
+    "x": 0.0125,
+    "y": 0.0094,
+    "w": 0.6264,
+    "h": 0.0422
+   },
+   "note": "masthead line in small letterspaced grey sans caps reading SINGAPORE · UPDATED OCTOBER 2026"
+  },
+  {
+   "id": "cv-link",
+   "kind": "control",
+   "grid": "I0:J0",
+   "box": {
+    "x": 0.8139,
+    "y": 0.0094,
+    "w": 0.1694,
+    "h": 0.0422
+   },
+   "note": "CV (PDF) link in small letterspaced amber sans caps at the right of the masthead"
+  },
+  {
+   "id": "masthead-rule",
+   "kind": "chrome",
+   "grid": "A0:J0",
+   "box": {
+    "x": 0,
+    "y": 0.0523,
+    "w": 1,
+    "h": 0.0281
+   },
+   "note": "thick bottle green rule across the full width under the masthead"
+  },
+  {
+   "id": "name",
+   "kind": "text",
+   "grid": "A1:F2",
+   "box": {
+    "x": 0.0139,
+    "y": 0.1242,
+    "w": 0.5861,
+    "h": 0.1156
+   },
+   "note": "the name Ziyi Cao as the headline, very large bold near black sans, flush left, one line"
+  },
+  {
+   "id": "intro",
+   "kind": "text",
+   "grid": "A2:J3",
+   "box": {
+    "x": 0.0111,
+    "y": 0.2523,
+    "w": 0.9666,
+    "h": 0.1179
+   },
+   "note": "one plain paragraph in a compact near black text serif, three lines, I study finance and economics at NUS and music at the Yong Siew Toh Conservatory. I play double bass in the NUS Symphony Orchestra and write a newsletter called Merlion Macro."
+  },
+  {
+   "id": "fact-university-label",
+   "kind": "text",
+   "grid": "A4:C4",
+   "box": {
+    "x": 0.0139,
+    "y": 0.4211,
+    "w": 0.1708,
+    "h": 0.0454
+   },
+   "note": "key fact label University in small grey sans"
+  },
+  {
+   "id": "fact-university-value",
+   "kind": "text",
+   "grid": "C4:H4",
+   "box": {
+    "x": 0.2472,
+    "y": 0.4211,
+    "w": 0.5514,
+    "h": 0.0454
+   },
+   "note": "key fact value National University of Singapore, Year 2 in small near black sans"
+  },
+  {
+   "id": "fact-degrees-label",
+   "kind": "text",
+   "grid": "A4:C5",
+   "box": {
+    "x": 0.0139,
+    "y": 0.4773,
+    "w": 0.1486,
+    "h": 0.0461
+   },
+   "note": "key fact label Degrees in small grey sans"
+  },
+  {
+   "id": "fact-degrees-value",
+   "kind": "text",
+   "grid": "C4:I5",
+   "box": {
+    "x": 0.2472,
+    "y": 0.4773,
+    "w": 0.6152,
+    "h": 0.0774
+   },
+   "note": "key fact value Business Administration (Finance) and Social Sciences (Economics) in small near black sans, two lines"
+  },
+  {
+   "id": "fact-second-major-label",
+   "kind": "text",
+   "grid": "A5:C6",
+   "box": {
+    "x": 0.0125,
+    "y": 0.5672,
+    "w": 0.2222,
+    "h": 0.0454
+   },
+   "note": "key fact label Second major in small grey sans"
+  },
+  {
+   "id": "fact-second-major-value",
+   "kind": "text",
+   "grid": "C5:H6",
+   "box": {
+    "x": 0.2472,
+    "y": 0.5672,
+    "w": 0.5014,
+    "h": 0.0454
+   },
+   "note": "key fact value Music, Yong Siew Toh Conservatory in small near black sans"
+  },
+  {
+   "id": "fact-orchestra-label",
+   "kind": "text",
+   "grid": "A6:C6",
+   "box": {
+    "x": 0.0125,
+    "y": 0.6258,
+    "w": 0.1708,
+    "h": 0.046
+   },
+   "note": "key fact label Orchestra in small grey sans"
+  },
+  {
+   "id": "fact-orchestra-value",
+   "kind": "text",
+   "grid": "C6:H6",
+   "box": {
+    "x": 0.2472,
+    "y": 0.6258,
+    "w": 0.5514,
+    "h": 0.046
+   },
+   "note": "key fact value Double bass, NUS Symphony Orchestra in small near black sans"
+  },
+  {
+   "id": "fact-newsletter-label",
+   "kind": "text",
+   "grid": "A6:C7",
+   "box": {
+    "x": 0.0139,
+    "y": 0.6844,
+    "w": 0.1819,
+    "h": 0.0415
+   },
+   "note": "key fact label Newsletter in small grey sans"
+  },
+  {
+   "id": "fact-newsletter-value",
+   "kind": "text",
+   "grid": "C6:E7",
+   "box": {
+    "x": 0.2472,
+    "y": 0.6844,
+    "w": 0.2291,
+    "h": 0.0415
+   },
+   "note": "key fact value Merlion Macro in small near black sans"
+  },
+  {
+   "id": "summary-label",
+   "kind": "text",
+   "grid": "A7:C8",
+   "box": {
+    "x": 0.0125,
+    "y": 0.7742,
+    "w": 0.2083,
+    "h": 0.0391
+   },
+   "note": "section label SUMMARY in small bold letterspaced near black sans caps"
+  },
+  {
+   "id": "summary-experience",
+   "kind": "text",
+   "grid": "A8:J8",
+   "box": {
+    "x": 0.0125,
+    "y": 0.8187,
+    "w": 0.9389,
+    "h": 0.0829
+   },
+   "note": "first summary point in near black text serif with a bold serif lead in, Experience. MAS. Corporate credit at Agricultural Bank of China Singapore. Head of the FICC desk at Apeiron."
+  },
+  {
+   "id": "contact-rule",
+   "kind": "chrome",
+   "grid": "A9:J9",
+   "box": {
+    "x": 0,
+    "y": 0.9297,
+    "w": 1,
+    "h": 0.0125
+   },
+   "note": "grey hairline across the full width above the pinned contact strip"
+  },
+  {
+   "id": "contact-email",
+   "kind": "control",
+   "grid": "A9:B9",
+   "box": {
+    "x": 0.068,
+    "y": 0.9461,
+    "w": 0.1375,
+    "h": 0.0383
+   },
+   "note": "EMAIL link in small letterspaced amber sans caps, centred in the first of three equal columns of the pinned strip"
+  },
+  {
+   "id": "contact-linkedin",
+   "kind": "control",
+   "grid": "E9:F9",
+   "box": {
+    "x": 0.393,
+    "y": 0.9461,
+    "w": 0.1889,
+    "h": 0.0383
+   },
+   "note": "LINKEDIN link in small letterspaced amber sans caps, centred in the middle column of the pinned strip"
+  },
+  {
+   "id": "contact-github",
+   "kind": "control",
+   "grid": "H9:I9",
+   "box": {
+    "x": 0.7458,
+    "y": 0.9461,
+    "w": 0.1597,
+    "h": 0.0383
+   },
+   "note": "GITHUB link in small letterspaced amber sans caps, centred in the last column of the pinned strip"
+  }
+ ]
+}
