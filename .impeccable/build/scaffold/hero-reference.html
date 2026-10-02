@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scaffold reference: home-comp-1.png</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin+Condensed:wght@600&display=swap">
+  <link rel="stylesheet" href="layout.css">
+  <style>html,body{margin:0}body{background:#f8f8f8}.region{box-sizing:border-box}.region.text p{white-space:pre-wrap}</style>
+</head>
+<body>
+<!-- Reference only. Every region sits at its measured box inside a comp-aspect frame. Take the boxes (layout.css), keep your own semantic structure. -->
+<main class="comp-frame" style="max-width:720px">
+  <div class="r-dateline region text" data-region="dateline"><!-- masthead line in small letterspaced grey sans caps reading SINGAPORE · UPDATED OCTOBER 2026 --><p style="font-size:var(--r-dateline-font);line-height:1.05;margin:0">dateline</p></div>
+  <div class="r-cv-link region control" data-region="cv-link"><!-- CV (PDF) link in small letterspaced amber sans caps at the right of the masthead: rebuild the control's chrome from the crop (comp-spec.mjs --crop cv-link); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-masthead-rule region chrome" data-region="masthead-rule"><!-- thick bottle green rule across the full width under the masthead --></div>
+  <div class="r-name region text" data-region="name"><!-- the name Ziyi Cao as the headline, very large bold near black sans, flush left, one line --><p style="font-size:var(--r-name-font);font-family:var(--r-name-family),sans-serif;font-weight:var(--r-name-weight);line-height:1.05;margin:0">name</p></div>
+  <div class="r-intro region text" data-region="intro"><!-- one plain paragraph in a compact near black text serif, three lines, I study finance and economics at NUS and music at the Yong Siew Toh Conservatory. I play double bass in the NUS Symphony Orchestra and write a newsletter called Merlion Macro. --><p style="font-size:var(--r-intro-font);line-height:1.05;margin:0">intro</p></div>
+  <div class="r-fact-university-label region text" data-region="fact-university-label"><!-- key fact label University in small grey sans --><p style="font-size:var(--r-fact-university-label-font);line-height:1.05;margin:0">fact-university-label</p></div>
+  <div class="r-fact-university-value region text" data-region="fact-university-value"><!-- key fact value National University of Singapore, Year 2 in small near black sans --><p style="font-size:var(--r-fact-university-value-font);line-height:1.05;margin:0">fact-university-value</p></div>
+  <div class="r-fact-degrees-label region text" data-region="fact-degrees-label"><!-- key fact label Degrees in small grey sans --><p style="font-size:var(--r-fact-degrees-label-font);line-height:1.05;margin:0">fact-degrees-label</p></div>
+  <div class="r-fact-degrees-value region text" data-region="fact-degrees-value"><!-- key fact value Business Administration (Finance) and Social Sciences (Economics) in small near black sans, two lines --><p style="font-size:var(--r-fact-degrees-value-font);line-height:1.05;margin:0">fact-degrees-value</p></div>
+  <div class="r-fact-second-major-label region text" data-region="fact-second-major-label"><!-- key fact label Second major in small grey sans --><p style="font-size:var(--r-fact-second-major-label-font);line-height:1.05;margin:0">fact-second-major-label</p></div>
+  <div class="r-fact-second-major-value region text" data-region="fact-second-major-value"><!-- key fact value Music, Yong Siew Toh Conservatory in small near black sans --><p style="font-size:var(--r-fact-second-major-value-font);line-height:1.05;margin:0">fact-second-major-value</p></div>
+  <div class="r-fact-orchestra-label region text" data-region="fact-orchestra-label"><!-- key fact label Orchestra in small grey sans --><p style="font-size:var(--r-fact-orchestra-label-font);line-height:1.05;margin:0">fact-orchestra-label</p></div>
+  <div class="r-fact-orchestra-value region text" data-region="fact-orchestra-value"><!-- key fact value Double bass, NUS Symphony Orchestra in small near black sans --><p style="font-size:var(--r-fact-orchestra-value-font);line-height:1.05;margin:0">fact-orchestra-value</p></div>
+  <div class="r-fact-newsletter-label region text" data-region="fact-newsletter-label"><!-- key fact label Newsletter in small grey sans --><p style="font-size:var(--r-fact-newsletter-label-font);line-height:1.05;margin:0">fact-newsletter-label</p></div>
+  <div class="r-fact-newsletter-value region text" data-region="fact-newsletter-value"><!-- key fact value Merlion Macro in small near black sans --><p style="font-size:var(--r-fact-newsletter-value-font);line-height:1.05;margin:0">fact-newsletter-value</p></div>
+  <div class="r-summary-label region text" data-region="summary-label"><!-- section label SUMMARY in small bold letterspaced near black sans caps --><p style="font-size:var(--r-summary-label-font);line-height:1.05;margin:0">summary-label</p></div>
+  <div class="r-summary-experience region text" data-region="summary-experience"><!-- first summary point in near black text serif with a bold serif lead in, Experience. MAS. Corporate credit at Agricultural Bank of China Singapore. Head of the FICC desk at Apeiron. --><p style="font-size:var(--r-summary-experience-font);line-height:1.05;margin:0">summary-experience</p></div>
+  <div class="r-contact-rule region chrome" data-region="contact-rule"><!-- grey hairline across the full width above the pinned contact strip --></div>
+  <div class="r-contact-email region control" data-region="contact-email"><!-- EMAIL link in small letterspaced amber sans caps, centred in the first of three equal columns of the pinned strip: rebuild the control's chrome from the crop (comp-spec.mjs --crop contact-email); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-contact-linkedin region control" data-region="contact-linkedin"><!-- LINKEDIN link in small letterspaced amber sans caps, centred in the middle column of the pinned strip: rebuild the control's chrome from the crop (comp-spec.mjs --crop contact-linkedin); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-contact-github region control" data-region="contact-github"><!-- GITHUB link in small letterspaced amber sans caps, centred in the last column of the pinned strip: rebuild the control's chrome from the crop (comp-spec.mjs --crop contact-github); its ink box, border, fill, radius, and label size are the comp's --></div>
+</main>
+</body>
+</html>
