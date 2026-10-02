@@ -1,0 +1,40 @@
+{
+  "title": "Choose the layout for your home page",
+  "question": "Three layouts of the Research Note on a phone. The build has to match the one you pick, so choose what should carry forward. Use the steer box to combine layouts or change anything that feels false.",
+  "options": [
+    {
+      "id": "comp-1",
+      "label": "Plain paragraph first",
+      "kicker": "LAYOUT 1",
+      "thesis": "Your name, one plain paragraph in your voice, then key facts set as aligned type.",
+      "palette": ["#FFFFFF", "#16181B", "#0F3B2F", "#6B7177", "#E07A1F"],
+      "materials": ["house style research PDF", "aligned tabular type"],
+      "viewport": "Masthead with the CV link, your name, a four line paragraph, five key facts, the start of the summary, and a contact strip pinned at the bottom.",
+      "risk": "The most relaxed of the three. Experience only starts at the bottom of the first screen.",
+      "comp": ".impeccable/mocks/home-comp-1.png"
+    },
+    {
+      "id": "comp-2",
+      "label": "Key points first",
+      "kicker": "LAYOUT 2",
+      "thesis": "Three short key points up front, then a dense experience table.",
+      "palette": ["#FFFFFF", "#16181B", "#0F3B2F", "#6B7177", "#E07A1F"],
+      "materials": ["house style research PDF", "ruled experience table"],
+      "viewport": "Masthead with the CV link, your name, three bold lead in points for study, music and writing, then an experience table, with the contact strip pinned at the bottom.",
+      "risk": "Densest and closest to a real research note. The table shows honest gaps until your CV details arrive.",
+      "comp": ".impeccable/mocks/home-comp-2.png"
+    },
+    {
+      "id": "comp-3",
+      "label": "Side headings",
+      "kicker": "LAYOUT 3",
+      "thesis": "A printed report with side headings, every block labelled in the margin.",
+      "palette": ["#FFFFFF", "#16181B", "#0F3B2F", "#6B7177", "#E07A1F"],
+      "materials": ["house style research PDF", "margin heads and hairlines"],
+      "viewport": "Masthead, your name, contact links right under it, then blocks for study, music, writing and experience with labels in a narrow left column.",
+      "risk": "Calmest to read, but the narrow label column leaves less room for long role titles on small phones.",
+      "comp": ".impeccable/mocks/home-comp-3.png"
+    }
+  ],
+  "steer": true
+}

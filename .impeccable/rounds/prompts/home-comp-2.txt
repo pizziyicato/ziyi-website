@@ -1,0 +1,16 @@
+Generation (Cursor GenerateImage, 9:16, reference = the approved decision comp .impeccable/mocks/decision/assigned.webp, source render assets/assigned.jpg):
+Flat, straight-on, high-fidelity UI design comp of the first screen of a personal website on a phone. Portrait, edge to edge, exactly the screen, no device frame, no hand, no perspective, no drop shadow around it.
+
+Same visual world as the reference image, page one of a bank's sell side research note on a phone. Keep the reference's palette exactly: pure white ground, near black ink #16181B, grey labels #6B7177, one thick deep bottle green #0F3B2F rule under the masthead, and warm amber #E07A1F only for live links. Keep its type exactly: a bold sturdy grotesque sans for the name, a compact text serif for body text, small letterspaced grey caps for labels. Keep its rules: no boxes, no cards, no shaded panels, no icons, no logos, no photos, no illustrations. Change the structure, not the look.
+
+New structure from top to bottom:
+1. The same masthead line. SINGAPORE · UPDATED OCTOBER 2026 at left in small grey caps, CV (PDF) at right in amber, and the thick bottle green rule beneath it.
+2. Ziyi Cao in the bold grotesque, very large, flush left, one line.
+3. A small bold caps label KEY POINTS, then three short points with generous space between them. Each point starts with a bold serif lead in followed by plain serif text. No bullet icons. The three points read exactly:
+Studies. Finance and economics at NUS, and music at the Yong Siew Toh Conservatory.
+Plays. Double bass in the NUS Symphony Orchestra.
+Writes. Merlion Macro, a newsletter.
+4. A small bold caps label EXPERIENCE, then a dense two column table with fine grey hairlines between rows only. Organisation on the left in near black, role on the right in grey. Rows exactly: Monetary Authority of Singapore with to come in light grey. Agricultural Bank of China Singapore with Corporate credit. Apeiron with Head of the FICC desk. NUS Risk Society with to come in light grey. The table continues past the bottom edge.
+5. Pinned to the bottom edge, the same thin contact strip with a hairline above it, reading EMAIL   LINKEDIN   GITHUB in amber small caps.
+
+Precise and calm, denser than the reference, the one minute summary up front. Spell every word exactly as given. No colons, no dashes and no semicolons in any visible text.

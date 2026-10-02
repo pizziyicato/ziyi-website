@@ -1,0 +1,93 @@
+{
+  "title": "Choose the visual world for your home page",
+  "question": "The roll assigned the Research Note. Keep it, take Impeccable's pick or the standard, or re-roll. Three more catalog worlds (a comic page, a storm of letters and an animated forest) wait in the re-roll pool.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Research Note",
+      "kicker": "THE ROLL",
+      "lineage": "Page one of a sell side research note",
+      "thesis": "Page one of a research note, built for a reader with sixty seconds.",
+      "palette": ["#FFFFFF", "#16181B", "#0F3B2F", "#6B7177", "#E07A1F"],
+      "materials": ["house style research PDF", "aligned tabular type"],
+      "viewport": "A dated masthead line, your name as the headline, one plain paragraph naming finance, economics and music, then key facts set as aligned type.",
+      "risk": "Can read as a bank's house template, or as a joke about rating yourself if it borrowed ratings or price targets. It never does.",
+      "raised": [
+        { "from": "challenger-chaekgeori", "raise": "Every missing fact is an honest empty slot carrying its TODO note, never filler." },
+        { "from": "challenger-cracktro", "raise": "No boxes, cards or shaded panels. Rank comes from type size, weight and position alone." },
+        { "from": "challenger-nixie", "raise": "One warm accent, lit only where something is live, the CV link and the contact line. Everything else stays in ink." }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.webp"
+    },
+    {
+      "id": "model-pick",
+      "label": "Term Sheet",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Indicative term sheets from loan and bond desks",
+      "thesis": "Two columns, label and fact, for a reader who wants terms, not adjectives.",
+      "palette": ["#FDFDFB", "#121212", "#9A9A9A", "#1B3A8A"],
+      "materials": ["word processed legal document", "numbered two column table"],
+      "viewport": "Your name as the document title, then a numbered two column table of plain facts running down the screen.",
+      "risk": "The CV as a term sheet is a familiar finance student joke. It only works as a grammar, never a gag.",
+      "comp": ".impeccable/mocks/decision/model-pick.webp"
+    },
+    {
+      "id": "challenger-chaekgeori",
+      "label": "Chaekgeori Bookshelf",
+      "verdict": "declined",
+      "lineage": "Korean scholar's bookshelf screens in reverse perspective",
+      "thesis": "A portrait made only of the owner's things, shelf by shelf.",
+      "palette": ["#EFE8D8", "#5B8A72", "#B64A35", "#2B2622"],
+      "materials": ["mineral pigment on silk", "outlined objects with no shadow"],
+      "viewport": "A cabinet of shelf boxes opening toward the reader, each holding one of your things.",
+      "case": "Fuses as a portrait built from your things, but reads as painted art to a banker and slows the one minute scan.",
+      "kept": "Empty boxes show the back of the cabinet, so missing facts stay honest empty slots.",
+      "risk": "Painted and unfamiliar to a banker, and a short step from a bento grid.",
+      "hero": "https://impeccable.style/worlds/cards/graphic-worlds-publishing-chaekgeori-reverse-perspective-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/graphic-worlds-publishing-chaekgeori-reverse-perspective.webp"
+    },
+    {
+      "id": "challenger-cracktro",
+      "label": "Cracktro Scroller",
+      "verdict": "declined",
+      "lineage": "Demo scene title screens",
+      "thesis": "Lines of bitmap text on a black void, ranked by depth.",
+      "palette": ["#050505", "#5A5A5A", "#EDE8DA", "#F2A93B"],
+      "materials": ["bitmap type", "emissive black void"],
+      "viewport": "Your name as one still ivory line over drifting grey dust.",
+      "case": "Fuses as plain lines of text, but bankers don't see their world in it and it reads flashy.",
+      "kept": "Nothing is enclosed by a rule or a box. Type alone carries rank.",
+      "risk": "Reads as a gaming or hacker page, the opposite of what a banker expects.",
+      "hero": "https://impeccable.style/worlds/cards/operate-c-cracktro-scroller-queue-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/operate-c-cracktro-scroller-queue.webp"
+    },
+    {
+      "id": "challenger-nixie",
+      "label": "Nixie Counter",
+      "verdict": "declined",
+      "lineage": "Laboratory counters with nixie tubes",
+      "thesis": "Every value a glowing digit in a fixed place.",
+      "palette": ["#16181A", "#FF7A1A", "#7D8287", "#C9D3D6"],
+      "materials": ["glass tube envelopes", "blackened steel panel"],
+      "viewport": "Banks of glowing digits on a steel panel with engraved labels.",
+      "case": "Fuses only where there are numbers, and your page has almost none worth lighting.",
+      "kept": "The lit digit is the only warm colour, so the accent marks only what is live.",
+      "risk": "Needs numbers the page does not have, and glowing digits read as flashy.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-nixie-laboratory-counter-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/signals-instruments-nixie-laboratory-counter.webp"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "comp", "toggle": true },
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "A clean student personal site, made with care.",
+    "palette": ["#FFFFFF", "#111827", "#2563EB"],
+    "materials": ["clean single column", "system sans"],
+    "viewport": "Your name large, a short bio, a row of links, then experience and projects in a tidy list.",
+    "risk": "Indistinguishable from other student sites by design.",
+    "comp": ".impeccable/mocks/decision/canon.webp"
+  },
+  "steer": true
+}

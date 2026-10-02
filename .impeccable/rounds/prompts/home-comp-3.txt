@@ -1,0 +1,20 @@
+Generation (Cursor GenerateImage, 9:16, reference = the approved decision comp .impeccable/mocks/decision/assigned.webp, source render assets/assigned.jpg):
+Flat, straight-on, high-fidelity UI design comp of the first screen of a personal website on a phone. Portrait, edge to edge, exactly the screen, no device frame, no hand, no perspective, no drop shadow around it.
+
+Same visual world as the reference image, page one of a bank's sell side research note on a phone. Keep the reference's palette exactly: pure white ground, near black ink #16181B, grey labels #6B7177, one thick deep bottle green #0F3B2F rule under the masthead, and warm amber #E07A1F only for live links. Keep its type exactly: a bold sturdy grotesque sans for the name, a compact text serif for body text, small letterspaced grey caps for labels. Keep its rules: no boxes, no cards, no shaded panels, no icons, no logos, no photos, no illustrations. Change the structure, not the look.
+
+New structure from top to bottom:
+1. The same masthead line, SINGAPORE · UPDATED OCTOBER 2026 at left in small grey caps, with the thick bottle green rule beneath it. Nothing at the right of the masthead.
+2. Ziyi Cao in the bold grotesque, very large, flush left, one line.
+3. Directly under the name, one line of amber small caps links reading EMAIL   LINKEDIN   GITHUB   CV (PDF).
+4. Below that the page becomes a two column document with margin heads, like the side headings in a printed research report. A narrow left column about a quarter of the screen width holds small grey letterspaced caps labels, each aligned to the top of its block. The wide right column holds the content in the text serif. A fine grey hairline runs across the full width above each block. The blocks read exactly:
+STUDY, then Business Administration (Finance) and Social Sciences (Economics) at the National University of Singapore. Year 2.
+MUSIC, then Second major in Music at the Yong Siew Toh Conservatory. Double bass in the NUS Symphony Orchestra.
+WRITING, then Merlion Macro, my newsletter.
+EXPERIENCE, then MAS. Corporate credit at Agricultural Bank of China Singapore. Head of the FICC desk at Apeiron. This block continues past the bottom edge.
+5. No strip pinned at the bottom.
+
+An annotated document rather than a list, calm and exact. Spell every word exactly as given. No colons, no dashes and no semicolons in any visible text.
+
+Edit pass (Cursor GenerateImage, 9:16, reference = the render above), repairing garbled text in the EXPERIENCE block:
+Edit of the reference image. Keep the whole image exactly as it is, every label, line, hairline, colour and the layout, with one change only. In the last block, labelled EXPERIENCE, the serif text in the right column is garbled. Replace that text so it reads exactly, in the same serif at the same size and line spacing, wrapping naturally inside the right column: MAS. Corporate credit at Agricultural Bank of China Singapore. Head of the FICC desk at Apeiron. Nothing else changes. No colons, no dashes and no semicolons in any visible text.

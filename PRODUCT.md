@@ -60,7 +60,6 @@ Most student sites lead with what the student wants and how they would like to b
 **Terminology.** MAS is the Monetary Authority of Singapore. FICC is fixed income, currencies and commodities. YST is the Yong Siew Toh Conservatory.
 
 **Open decisions.**
-- Name order on the site. Ziyi Cao comes from the Mac account name and is not yet confirmed by Ziyi.
 - Email address, LinkedIn URL and GitHub profile. Git commits use the handle `pizziyicato`.
 - The CV file, and which version goes up if he keeps more than one.
 - Role title, team and dates for each experience entry as on the CV, and a plain line on what Apeiron is.
@@ -78,10 +77,12 @@ Most student sites lead with what the student wants and how they would like to b
 - **Name.** The site is Ziyi's own, under his name. Merlion Macro is a separate brand with its own identity, described in its launch plan. Whether this site echoes that identity is a later design decision, not a commitment.
 - **Voice.** Written in Ziyi's voice. Plain, specific and humble, like a real student wrote it. No marketing language and nothing that reads as AI polished. No em dashes or other dashes, no colons and no semicolons in site copy.
 - **Silence on recruiting.** No stated goals, target divisions or "open to" lines.
+- **What would feel wrong, in Ziyi's words.** A generic portfolio template anyone could have. Anything too flashy or arty for a banker reading it. A LinkedIn profile pasted onto a page.
 
 ## Evidence on Hand
 
-Confirmed by Ziyi in this init.
+Confirmed by Ziyi.
+- His name on the site reads Ziyi Cao.
 - Degree, year, both majors of the double degree, and the Music second major at YST.
 - The five experience names listed above.
 - Merlion Macro exists and he writes it. Other writing is mentioned but not listed.
@@ -89,7 +90,6 @@ Confirmed by Ziyi in this init.
 - Double bass in the NUS Symphony Orchestra.
 
 Found on this machine, to confirm before use.
-- Mac account name "Ziyi Cao".
 - Git commit handle `pizziyicato`.
 - A Merlion Macro launch plan summary dated 26 August 2026, at `~/.claude/plugins/cache/merlion-macro-plugin-pack/merlion-suite/1.0.0/references/ARTIFACT_REQUIREMENTS.md`. It describes a weekly multi asset global macro letter from Singapore with an Asian lens, published on Sundays, and states that it is not proof anything is live.
 
