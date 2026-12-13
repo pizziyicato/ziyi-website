@@ -7,7 +7,7 @@ related_targets: []
 
 ## Scope
 
-Home page of Ziyi Cao's personal site. Visitor mode persuade. Mobile first, comp-led. The writing page is a later surface in the same world.
+Home page of Ziyi Cao's personal site. Visitor mode persuade. Mobile first. The writing page is a later surface in the same world.
 
 ## Audience, job and action
 
@@ -15,33 +15,28 @@ A banker or recruiter opens the link on a phone after an application, a coffee c
 
 ## Chosen direction
 
-Research Note, layout 1, plain paragraph first. Approved comp `.impeccable/mocks/home-comp-1.png`, 720x1280, a 360 px phone screen at 2x. Approved by Ziyi on the comp round, on the decision page and again in chat.
+J.P. Morgan Private Bank page, pinned by Ziyi when he asked for that vibe. Replaces the night instrument. Jane Street was the earlier ask and was dropped before the build.
 
-Memorable moment. His name at headline scale over one plain paragraph that puts music beside finance and economics, read like page one of a research note.
+Memorable moment. The first screen is a charcoal field with his name in a display serif. The white bar above it stays quiet.
 
 ## Direction contract
 
-THESIS. Page one of a sell side research note, built for a reader with sixty seconds. It refuses the student portfolio template (hello hero, round photo, skill chips, project cards, icon row) and the AI editorial broadsheet.
+THESIS. A personal record that reads like a private bank page. Quiet, editorial, and exact. It refuses the night instrument, the Apple page, and a LinkedIn profile pasted onto a site.
 
-OWN-WORLD. White ground #FFFFFF, ink #16181B, grey #6B7177 for masthead and labels. Bottle green #0F3B2F only as the thick rule under the masthead. Amber #E07A1F only on live links, the CV and the contact strip. Bold sturdy sans for the name and labels, compact text serif for prose. No boxes, cards, shaded panels, icons or photos. Rank comes from type size, weight and position. Missing facts are honest empty slots marked [TODO Ziyi].
+OWN-WORLD. White masthead, charcoal opening #262320, warm paper #f8f7f4 below, ink #262320, body #384143, stone #cac8c5 on charcoal, brown #936846 only for the CV action where contrast holds. Libre Caslon Display for the name and section titles. Google Sans Flex for body and labels. No photos until Ziyi provides one. No invented claims. Missing facts stay [TODO Ziyi].
 
-STORY. In one screen the visitor learns he studies finance and economics at NUS and music at YST, plays double bass in the NUS Symphony Orchestra and writes Merlion Macro. Scrolling, they see where he has worked, then keep the CV or write to him.
+STORY. In one screen the visitor reads his name, Living life to the fullest, and the facts. Studying names his degrees. Orchestra names NUS Symphony Orchestra and NUS Wind Symphony. Newsletter names Merlion Macro, with the other newsletters still a placeholder. Scrolling, they read the record, then write to him or keep the CV.
 
-FIRST VIEWPORT. Dated masthead in small grey caps with amber CV (PDF) at the right, thick green rule beneath. Ziyi Cao very large in bold sans, flush left. One plain serif paragraph. Five key facts as aligned grey label and ink value rows. SUMMARY label and the experience point at the fold. Contact strip with Email, LinkedIn and GitHub in amber, pinned to the bottom with a hairline above. The primary actions are the CV link and the pinned strip.
+FIRST VIEWPORT. White bar with the wordmark Ziyi, the section links and the CV action. The page name stays Ziyi Cao. Section links include Projects. On a phone the section links sit on a second row of that bar. Charcoal field. Name at display scale in the upper opening, the line beneath in the body face, then the five facts. On a wide screen the facts sit beside the name. The primary action is the CV.
 
-FORM. Sell side research note, page one. Position 3 on the ordered list of seven. Seed key c005b4c6, kind assigned. Raised by chaekgeori (honest empty slots), cracktro (no boxes, type carries rank) and nixie (one warm accent, only where live).
+This pin was built from the live J.P. Morgan Private Bank page Ziyi named. No Private Bank comp was approved. The October research-note comp is retired and is not the target.
+
+FORM. User-pinned private bank page. Seed key b053053d belonged to the Jane Street round. This pin supersedes that round.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
-## Comp parts that must not be literalized
-
-- Every word ships as live text. Nothing in the comp is a raster region.
-- The masthead date is a fact that ages. It comes from one value Ziyi updates.
-- CV (PDF), Email, LinkedIn and GitHub are real links. Their targets stay [TODO Ziyi] until he supplies them.
-- The experience point stops at the fold in the comp. Below the fold the page continues in the same grammar, never a new one.
-
 ## Unresolved
 
-- CV file and which version, email address, LinkedIn URL, GitHub URL.
+- CV file and which version, email address, GitHub URL. LinkedIn is https://www.linkedin.com/in/cziyi.
 - Role, team and dates for each experience entry, and what Apeiron is.
-- Merlion Macro URL and status, other writing, project names and links, music extras.
+- Merlion Macro URL and status, the other newsletter names, project names and links, music extras.

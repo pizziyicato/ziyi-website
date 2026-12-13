@@ -1,0 +1,14 @@
+---
+import { TODO } from "../data/profile";
+
+interface Props {
+  value: string;
+}
+
+const { value } = Astro.props;
+const at = value.indexOf(TODO);
+const text = at < 0 ? value : value.slice(0, at).trimEnd();
+const todo = at < 0 ? "" : value.slice(at);
+---
+
+{text}{text && todo && " "}{todo && <span class="todo">{todo}</span>}

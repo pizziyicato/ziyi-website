@@ -1,15 +1,164 @@
 ---
-// Placeholder. The real home page gets built with /impeccable in Cursor.
+import Base from "../layouts/Base.astro";
+import Text from "../components/Text.astro";
+import { profile, links } from "../data/profile";
+
+type Link = { label: string; href: string | null; todo: string };
+
+const target = (link: Link) => link.href ?? "#contact";
+
+const contact = [
+  { label: "Email", link: links.email },
+  { label: "LinkedIn", link: links.linkedin },
+  { label: "GitHub", link: links.github },
+  { label: "CV", link: links.cv },
+];
 ---
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <title>Ziyi</title>
-  </head>
-  <body>
-    <h1>Ziyi</h1>
-  </body>
-</html>
+
+<Base>
+  <header class="bar">
+    <a class="mark" href="/">{profile.mark}</a>
+    <nav aria-label="Page">
+      <a href="#experience">Experience</a>
+      <a href="#writing">Writing</a>
+      <a href="#projects">Projects</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="cv" href={target(links.cv)}>{links.cv.label}</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name">{profile.name}</h1>
+        <p class="lede">{profile.intro}</p>
+      </div>
+      <dl class="spec">
+        {
+          profile.facts.map((fact) => (
+            <div>
+              <dt>{fact.label}</dt>
+              <dd><Text value={fact.value} /></dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section class="bay" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="log" role="list">
+          {
+            profile.experience.map((entry) => (
+              <li>
+                <p class="org">{entry.org}</p>
+                <p class="detail">
+                  <Text value={entry.role} />
+                </p>
+                <p class="meta">
+                  <Text value={entry.dates} />
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="bay" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <h2 id="writing-title">Writing</h2>
+        <ul class="bays" role="list">
+          {
+            profile.writing.map((piece) => (
+              <li>
+                <p class="org">{piece.title || piece.label}</p>
+                <p class="detail">
+                  <Text value={piece.note} />
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="bay" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <ul class="log" role="list">
+          {
+            profile.projects.map((project) => (
+              <li>
+                {project.title && <p class="org">{project.title}</p>}
+                <p class="detail">
+                  <Text value={project.note} />
+                </p>
+                <p class="meta">
+                  <Text value={project.label} />
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="bay bay-music" id="music" aria-labelledby="music-title">
+      <div class="wrap">
+        <h2 id="music-title">Music</h2>
+        <p class="statement">
+          Double bass in the NUS Symphony Orchestra and NUS Wind Symphony. 2nd Major in Performing Arts (Music).
+        </p>
+        <ul class="spec spec-inline" role="list">
+          {
+            profile.music.map((item) => (
+              <li>
+                <span>{item.label}</span>
+                <span>
+                  {item.title && <>{item.title}. </>}
+                  <Text value={item.note} />
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="bay" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Contact</h2>
+        <ul class="reach" role="list">
+          {
+            contact.map(({ label, link }) => (
+              <li>
+                {link.href ? (
+                  <a
+                    href={link.href}
+                    {...(link.href.startsWith("http")
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
+                  >
+                    {label}
+                  </a>
+                ) : (
+                  <>
+                    <span class="reach-label">{label}</span>
+                    <Text value={link.todo} />
+                  </>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>{profile.place} · {profile.updated}</p>
+  </footer>
+</Base>

@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T09:50:00.000Z",
+  "title": "Design System: Ziyi Cao",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Ledger Brown",
+        "canonical": "#936846",
+        "tonalRamp": ["#1a0400", "#3a1600", "#5f3815", "#825937", "#a87b59", "#cea07c", "#f6c6a1", "#ffe7cd"]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Opening Charcoal",
+        "canonical": "#262320",
+        "tonalRamp": ["#0d0b09", "#24211e", "#45423e", "#66625f", "#898582", "#aeaaa6", "#d4d0cc", "#f1eeeb"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#f8f7f4",
+        "tonalRamp": ["#0c0b0a", "#22221f", "#434240", "#646361", "#878683", "#acaba8", "#d2d1ce", "#efeeec"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Masthead White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0b0b0b", "#222222", "#424242", "#636363", "#868686", "#ababab", "#d1d1d1", "#eeeeee"]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Body Slate",
+        "canonical": "#384143",
+        "tonalRamp": ["#070c0d", "#1b2325", "#3b4446", "#5c6567", "#7e888b", "#a2adaf", "#c8d3d6", "#e8f0f2"]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Quiet Mute",
+        "canonical": "#564f46",
+        "tonalRamp": ["#0e0a06", "#272119", "#484138", "#696259", "#8d857b", "#b1a99f", "#d8d0c5", "#f3ede6"]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone Label",
+        "canonical": "#cac8c5",
+        "tonalRamp": ["#0c0b0a", "#23211f", "#444240", "#656360", "#888683", "#acaaa7", "#d3d1ce", "#f0eeec"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "#e8e5e3",
+        "tonalRamp": ["#0c0b0a", "#232120", "#444240", "#656361", "#888584", "#adaaa8", "#d3d0ce", "#f0eeec"]
+      },
+      "hairline-hero": {
+        "role": "neutral",
+        "displayName": "Charcoal Hairline",
+        "canonical": "rgba(202, 200, 197, 0.35)",
+        "tonalRamp": ["#0c0b0a", "#23211f", "#444240", "#656360", "#888683", "#acaaa7", "#d3d1ce", "#f0eeec"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name on the charcoal opening." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles on paper." },
+      "title": { "displayName": "Title", "purpose": "Organisation and piece names in the record lists." },
+      "reach": { "displayName": "Reach", "purpose": "Contact names." },
+      "mark": { "displayName": "Mark", "purpose": "Wordmark in the masthead." },
+      "lede": { "displayName": "Lede", "purpose": "The line under the name." },
+      "statement": { "displayName": "Statement", "purpose": "The music sentence." },
+      "body": { "displayName": "Body", "purpose": "Running detail on paper." },
+      "spec": { "displayName": "Spec", "purpose": "Fact values." },
+      "nav": { "displayName": "Nav", "purpose": "Section links in the masthead." },
+      "label": { "displayName": "Label", "purpose": "Fact labels, sentence case as written." },
+      "meta": { "displayName": "Meta", "purpose": "Dates, project labels, footer, and placeholders." },
+      "action": { "displayName": "Action", "purpose": "CV label." }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-settle",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for the opening copy settle."
+      },
+      {
+        "name": "settle",
+        "value": "translateY(10px) to translateY(0) over 0.9s",
+        "purpose": "Opening copy enters with a short rise when reduced motion is not requested."
+      },
+      {
+        "name": "scroll",
+        "value": "scroll-behavior: smooth",
+        "purpose": "In-page links scroll smoothly unless reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      { "name": "wide", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "CV action",
+      "kind": "button",
+      "refersTo": "cv-action",
+      "description": "The only filled control, used for the CV link in the masthead.",
+      "html": "<a class=\"ds-cv\" href=\"#contact\">CV (PDF)</a>",
+      "css": ".ds-cv { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; background: #936846; color: #ffffff; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500; text-decoration: none; } .ds-cv:hover { background: #262320; color: #ffffff; text-decoration: none; } .ds-cv:focus-visible { outline: 1px solid #936846; outline-offset: 3px; }"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "White sticky bar with the wordmark, section links, and the CV action.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-mark\" href=\"/\">Ziyi Cao</a><nav class=\"ds-nav\" aria-label=\"Page\"><a href=\"#experience\">Experience</a><a href=\"#writing\">Writing</a><a href=\"#projects\">Projects</a><a href=\"#music\">Music</a><a href=\"#contact\">Contact</a></nav><a class=\"ds-cv\" href=\"#contact\">CV (PDF)</a></header>",
+      "css": ".ds-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 0 40px; background: #ffffff; border-bottom: 1px solid #e8e5e3; } .ds-mark { color: #262320; font-family: \"Libre Caslon Display\", Palatino, \"Times New Roman\", serif; font-size: 22px; font-weight: 400; letter-spacing: -0.02em; text-decoration: none; } .ds-mark:hover { color: #936846; text-decoration: none; } .ds-nav { display: flex; align-items: center; gap: 12px; margin-left: auto; } .ds-nav a { color: #262320; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; text-decoration: none; } .ds-nav a:hover { color: #936846; text-decoration: none; } .ds-mark:focus-visible, .ds-nav a:focus-visible, .ds-cv:focus-visible { outline: 1px solid #936846; outline-offset: 3px; } .ds-cv { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; background: #936846; color: #ffffff; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500; text-decoration: none; } .ds-cv:hover { background: #262320; }"
+    },
+    {
+      "name": "Fact row",
+      "kind": "custom",
+      "refersTo": "spec",
+      "description": "A label and value separated by a stone hairline on the charcoal opening.",
+      "html": "<dl class=\"ds-spec\"><div><dt>University</dt><dd>National University of Singapore, Year 2</dd></div><div><dt>2nd Major</dt><dd>Performing Arts (Music)</dd></div></dl>",
+      "css": ".ds-spec { margin: 0; max-width: 40rem; background: #262320; color: #ffffff; padding: 8px 22px; } .ds-spec > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 18px; align-items: baseline; padding: 16px 0; border-top: 1px solid rgba(202, 200, 197, 0.35); } .ds-spec > div:last-child { border-bottom: 1px solid rgba(202, 200, 197, 0.35); } .ds-spec dt { margin: 0; color: #cac8c5; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; } .ds-spec dd { margin: 0; color: #ffffff; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; }"
+    },
+    {
+      "name": "Record row",
+      "kind": "card",
+      "refersTo": "log",
+      "description": "A paper list row with a serif name, body detail, and a mute date.",
+      "html": "<article class=\"ds-log\"><p class=\"ds-org\">Monetary Authority of Singapore</p><p class=\"ds-detail\">[TODO Ziyi] role and team as on the CV</p><p class=\"ds-meta\">[TODO Ziyi] dates</p></article>",
+      "css": ".ds-log { padding: 26px 0 28px; border-bottom: 1px solid #e8e5e3; background: #f8f7f4; } .ds-org { margin: 0; color: #262320; font-family: \"Libre Caslon Display\", Palatino, \"Times New Roman\", serif; font-size: 1.7rem; font-weight: 400; letter-spacing: -0.02em; } .ds-detail { margin: 8px 0 0; max-width: 68ch; color: #384143; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 300; line-height: 1.55; } .ds-meta { margin: 8px 0 0; color: #564f46; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; }"
+    },
+    {
+      "name": "Contact name",
+      "kind": "custom",
+      "refersTo": "reach",
+      "description": "A large serif contact name. A live link turns brown on hover. A missing destination stays as text with a placeholder under it.",
+      "html": "<ul class=\"ds-reach\"><li><a href=\"https://www.linkedin.com/in/cziyi\">LinkedIn</a></li><li><span class=\"ds-reach-label\">Email</span><span class=\"ds-todo\">[TODO Ziyi] email address</span></li></ul>",
+      "css": ".ds-reach { margin: 0; padding: 0; list-style: none; background: #f8f7f4; } .ds-reach li { padding: 10px 0 16px; border-bottom: 1px solid #e8e5e3; } .ds-reach a, .ds-reach-label { display: block; font-family: \"Libre Caslon Display\", Palatino, \"Times New Roman\", serif; font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.08; color: #262320; text-decoration: none; } .ds-reach a:hover { color: #936846; text-decoration: none; } .ds-reach a:focus-visible { outline: 1px solid #936846; outline-offset: 3px; } .ds-todo { display: block; margin-top: 6px; color: #564f46; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.92em; font-weight: 400; }"
+    },
+    {
+      "name": "Music statement",
+      "kind": "custom",
+      "refersTo": "statement",
+      "description": "The music sentence in the body face, charcoal on paper.",
+      "html": "<p class=\"ds-statement\">Double bass in the NUS Symphony Orchestra and NUS Wind Symphony. 2nd Major in Performing Arts (Music).</p>",
+      "css": ".ds-statement { margin: 0; max-width: 28em; color: #262320; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: clamp(1.15rem, 2vw, 1.35rem); font-weight: 300; line-height: 1.45; letter-spacing: 0; }"
+    },
+    {
+      "name": "Skip link",
+      "kind": "custom",
+      "refersTo": "skip-link",
+      "description": "Charcoal skip control that appears when focused.",
+      "html": "<a class=\"ds-skip\" href=\"#main\">Skip to content</a>",
+      "css": ".ds-skip { display: inline-block; padding: 8px 12px; background: #262320; color: #ffffff; font-family: \"Google Sans Flex\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; text-decoration: none; } .ds-skip:focus-visible { outline: 1px solid #936846; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Private Bank Record",
+    "overview": "The page reads as a quiet personal record. A white masthead sits over a charcoal opening, then the rest of the page rests on warm paper. Libre Caslon Display carries the name, the wordmark, section titles, organisation names, and the contact labels. Google Sans Flex carries the tagline, body, fact rows, navigation, the music statement, and the CV action. Density stays low. Hairlines do the sorting. No photograph is on the page.\n\nThe first screen is the charcoal field with the name in the display serif and the facts beside or below it. The masthead stays white and quiet. Brown appears as the CV fill, the focus outline, the default in-text link, and the hover colour on the wordmark, the section links, and the contact names. The earlier night instrument and the retired research note are outside this system.",
+    "keyCharacteristics": [
+      "White masthead, charcoal opening, warm paper below",
+      "Libre Caslon Display for names and titles, Google Sans Flex for reading and labels",
+      "One brown accent, used as the CV fill and as the hover and focus colour",
+      "Square corners, 1px hairlines, no shadows",
+      "Mobile first, with a 760px shift to a wider gutter and a two-column opening"
+    ],
+    "rules": [
+      {
+        "name": "The Brown State Rule",
+        "body": "Brown is the only accent. It fills the CV action at rest, draws the focus outline, and marks hover on quiet charcoal links. It does not become a second page ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Grounds Rule",
+        "body": "Charcoal holds the opening. Paper holds every section after it. White belongs to the masthead.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Face Rule",
+        "body": "Libre Caslon Display is for the name, the wordmark, section titles, organisation names, and contact names. Google Sans Flex is for the tagline, body, labels, navigation, the music statement, and the CV action.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Reading Rule",
+        "body": "Body, lede, and the music statement stay at weight 300. Labels and the CV action step up to 500. Nothing on the page is set in uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Record Rule",
+        "body": "Surfaces stay flat at rest and in every state. Hover changes colour. It does not lift the surface.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Visible Gap Rule",
+        "body": "A missing fact stays on the page as a placeholder that starts with `[TODO Ziyi]`. The placeholder uses the quiet mute or stone colour of its ground. It is never replaced with invented copy.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do keep the white masthead, the charcoal opening `#262320`, and the warm paper `#f8f7f4` as the three grounds.",
+      "Do set the name, wordmark, section titles, organisation names, and contact names in Libre Caslon Display at weight 400.",
+      "Do set the tagline, body, fact labels, navigation, music statement, and CV label in Google Sans Flex.",
+      "Do use brown `#936846` for the CV fill, the focus outline, default links, and hover on quiet charcoal links.",
+      "Do separate rows with 1px rules, and change the masthead and opening at 760px.",
+      "Do keep missing facts as visible `[TODO Ziyi]` placeholders.",
+      "Do keep the second major as 2nd Major in Performing Arts (Music) wherever that fact is shown."
+    ],
+    "donts": [
+      "Don't add a photograph. The built page has none.",
+      "Don't bring back the night instrument or the retired research note.",
+      "Don't add shadows, rounded corners, or a second accent.",
+      "Don't set body copy or the music statement in the display serif.",
+      "Don't invent employers, numbers, results, or contact details to fill a gap.",
+      "Don't call the second major the Yong Siew Toh Conservatory."
+    ]
+  }
+}

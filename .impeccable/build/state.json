@@ -1,12 +1,15 @@
 {
   "tool": "build-phase",
   "version": 2,
+  "retired": true,
+  "retiredAt": "2026-12-13T09:50:00.000Z",
+  "retiredReason": "October research-note round. Superseded by the J.P. Morgan Private Bank pin. No Private Bank comp was approved. This pin was built from the live bank page Ziyi named.",
   "startedAt": "2026-10-02T01:39:31.119Z",
   "comp": ".impeccable/mocks/home-comp-1.png",
   "direction": "c005b4c6",
   "breakpoint": "720x1280",
   "artifact": null,
-  "phase": "hero",
+  "phase": "sections",
   "phases": {
     "comps": {
       "status": "closed",
@@ -52,17 +55,174 @@
       "forced": null
     },
     "hero": {
-      "status": "open",
+      "status": "closed",
       "openedAt": "2026-10-02T02:27:36.317Z",
-      "closedAt": null,
-      "attempts": 0,
+      "closedAt": "2026-10-02T03:18:29.149Z",
+      "attempts": 1,
       "notes": [],
-      "gate": null,
-      "forced": null
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 84% (match)",
+        "score": 0.8426,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/Users/ziyi/Library/CloudStorage/Box-Box/01 Ziyi Website/site/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "intro drift 64%",
+          "summary-label drift 70%",
+          "contact-email drift 73%"
+        ],
+        "worstIds": [
+          "intro",
+          "summary-label",
+          "contact-email"
+        ],
+        "worstCrops": [
+          {
+            "id": "intro",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6374,
+              "structure": 0.6038,
+              "color": 0.9481,
+              "colorIntersection": 0.9042,
+              "paletteMatch": 0.9717,
+              "detail": 0.0254,
+              "detailRaw": 0.2702,
+              "detailAdded": 0.4896,
+              "bands": 0.9467
+            },
+            "file": ".impeccable/review/diff/hero/regions/intro.png"
+          },
+          {
+            "id": "summary-label",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6972,
+              "structure": 0.675,
+              "color": 0.9555,
+              "colorIntersection": 0.9216,
+              "paletteMatch": 0.9737,
+              "detail": 0.5831,
+              "detailRaw": 0.5987,
+              "detailAdded": 0.0313,
+              "bands": 0.3333
+            },
+            "file": ".impeccable/review/diff/hero/regions/summary-label.png"
+          },
+          {
+            "id": "contact-email",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.7336,
+              "structure": 0.734,
+              "color": 0.9169,
+              "colorIntersection": 0.8592,
+              "paletteMatch": 0.948,
+              "detail": 0.4116,
+              "detailRaw": 0.4585,
+              "detailAdded": 0.0938,
+              "bands": 1
+            },
+            "file": ".impeccable/review/diff/hero/regions/contact-email.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 8 readings:",
+          "  text intro: letter-spacing is wider than the comp's (gap 0.079 vs 0.048 of the cap height); set letter-spacing to close it by about 1px",
+          "  text fact-orchestra-value: letter-spacing is wider than the comp's (gap 0.125 vs 0.074 of the cap height); set letter-spacing to close it by about 1px",
+          "  text intro: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "  text fact-university-label: the face renders 32% heavier than the comp's (ink density 0.80 vs 0.60); drop a weight step or use the ranked face",
+          "  text fact-newsletter-value: the face renders 26% heavier than the comp's (ink density 0.69 vs 0.55); drop a weight step or use the ranked face",
+          "  text fact-degrees-label: ink is #5c5c5c in the build, #1e1e1e in the comp; use the comp's colour",
+          "  text fact-second-major-label: ink is #585858 in the build, #aeaeae in the comp; use the comp's colour",
+          "  text fact-newsletter-label: ink is #5c5c5c in the build, #b0b0b0 in the comp; use the comp's colour"
+        ],
+        "regionVerdicts": {
+          "dateline": "match",
+          "cv-link": "match",
+          "masthead-rule": "match",
+          "name": "match",
+          "intro": "drift",
+          "fact-university-label": "match",
+          "fact-university-value": "match",
+          "fact-degrees-label": "match",
+          "fact-degrees-value": "drift",
+          "fact-second-major-label": "match",
+          "fact-second-major-value": "match",
+          "fact-orchestra-label": "match",
+          "fact-orchestra-value": "match",
+          "fact-newsletter-label": "match",
+          "fact-newsletter-value": "match",
+          "summary-label": "drift",
+          "summary-experience": "drift",
+          "contact-rule": "drift",
+          "contact-email": "drift",
+          "contact-linkedin": "drift",
+          "contact-github": "match"
+        },
+        "at": "2026-10-02T03:18:29.149Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text intro: letter-spacing is wider than the comp's (gap 0.088 vs 0.048 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "text intro: 4 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 3,
+        "text fact-university-label: the face renders 28% heavier than the comp's (ink density 0.77 vs 0.60); drop a weight step or use the ranked face": 1,
+        "text fact-university-value: the face renders 35% heavier than the comp's (ink density 0.61 vs 0.45); drop a weight step or use the ranked face": 1,
+        "text fact-degrees-value: the face renders 28% heavier than the comp's (ink density 0.67 vs 0.52); drop a weight step or use the ranked face": 1,
+        "text fact-newsletter-label: the face renders 25% heavier than the comp's (ink density 0.62 vs 0.50); drop a weight step or use the ranked face": 1,
+        "text fact-degrees-label: ink is #5b5b5b in the build, #1e1e1e in the comp; use the comp's colour": 1,
+        "text fact-second-major-label: ink is #595959 in the build, #aeaeae in the comp; use the comp's colour": 1,
+        "text fact-newsletter-label: ink is #595959 in the build, #b0b0b0 in the comp; use the comp's colour": 1,
+        "text intro: letter-spacing is wider than the comp's (gap 0.079 vs 0.048 of the cap height); set letter-spacing to close it by about 1px": 2,
+        "text fact-orchestra-value: letter-spacing is wider than the comp's (gap 0.125 vs 0.074 of the cap height); set letter-spacing to close it by about 1px": 2,
+        "text fact-university-label: the face renders 32% heavier than the comp's (ink density 0.80 vs 0.60); drop a weight step or use the ranked face": 2,
+        "text fact-newsletter-value: the face renders 26% heavier than the comp's (ink density 0.69 vs 0.55); drop a weight step or use the ranked face": 2,
+        "text fact-degrees-label: ink is #5c5c5c in the build, #1e1e1e in the comp; use the comp's colour": 2,
+        "text fact-second-major-label: ink is #585858 in the build, #aeaeae in the comp; use the comp's colour": 2,
+        "text fact-newsletter-label: ink is #5c5c5c in the build, #b0b0b0 in the comp; use the comp's colour": 2
+      },
+      "records": 2,
+      "history": [
+        {
+          "at": "2026-10-02T03:18:29.149Z",
+          "score": 0.8426,
+          "worstIds": [
+            "intro",
+            "summary-label",
+            "contact-email"
+          ],
+          "regionVerdicts": {
+            "dateline": "match",
+            "cv-link": "match",
+            "masthead-rule": "match",
+            "name": "match",
+            "intro": "drift",
+            "fact-university-label": "match",
+            "fact-university-value": "match",
+            "fact-degrees-label": "match",
+            "fact-degrees-value": "drift",
+            "fact-second-major-label": "match",
+            "fact-second-major-value": "match",
+            "fact-orchestra-label": "match",
+            "fact-orchestra-value": "match",
+            "fact-newsletter-label": "match",
+            "fact-newsletter-value": "match",
+            "summary-label": "drift",
+            "summary-experience": "drift",
+            "contact-rule": "drift",
+            "contact-email": "drift",
+            "contact-linkedin": "drift",
+            "contact-github": "match"
+          },
+          "artifactHash": null
+        }
+      ]
     },
     "sections": {
-      "status": "pending",
-      "openedAt": null,
+      "status": "open",
+      "openedAt": "2026-10-02T03:18:29.149Z",
       "closedAt": null,
       "attempts": 0,
       "notes": [],

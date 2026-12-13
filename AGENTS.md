@@ -17,4 +17,5 @@ The whole project lives in Box at `01 Ziyi Website/`.
 - Commit a working version before any large change.
 - Site copy is written in Ziyi's voice. Plain, specific and humble, never AI polished. No em dashes or other dashes, no colons and no semicolons in prose.
 - Never invent claims, employers, numbers or results. Leave a clearly marked placeholder and list it for Ziyi instead.
+- His second major is called 2nd Major in Performing Arts (Music). Never call it the Yong Siew Toh Conservatory. That is not the official name.
 - Do not publish details from his internships beyond what is on his CV.
